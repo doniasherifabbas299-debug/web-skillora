@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skillora | Dashboard</title>
+    <link rel="icon" href="skillora black big.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="homepage.css">
+</head>
+<body class="dashboard-page">
+    <div class="dashboard-overlay" id="dashboard-overlay"></div>
+    <div class="dashboard-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <a href="index.html" class="brand-link">
+                    <img src="skillora black big.png" alt="Skillora" class="brand-logo">
+                    <div>
+                        <strong>Skillora</strong>
+                        <span>Skill Exchange</span>
+                    </div>
+                </a>
+                <button class="sidebar-toggle" type="button" aria-label="طي القائمة" aria-expanded="true" aria-controls="sidebar">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a class="active" href="#overview"><i class="fa-solid fa-chart-column"></i><span>نظرة عامة</span></a>
+                <a href="#matches"><i class="fa-solid fa-user-group"></i><span>المطابقات</span></a>
+                <a href="#sessions"><i class="fa-solid fa-calendar-check"></i><span>الجلسات</span></a>
+                <a href="#activity"><i class="fa-solid fa-clock-rotate-left"></i><span>النشاط</span></a>
+                <a href="#skills"><i class="fa-solid fa-compass"></i><span>المهارات</span></a>
+                <a href="index.html"><i class="fa-solid fa-arrow-right-from-bracket"></i><span>العودة للواجهة</span></a>
+            </nav>
+
+            <div class="sidebar-card">
+                <p>اليوم</p>
+                <strong>4 جلسات</strong>
+                <span>3 طلبات جديدة بانتظار الرد</span>
+            </div>
+        </aside>
+
+        <div class="dashboard-main">
+            <header class="topbar">
+                <button class="topbar-sidebar-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="sidebar">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="topbar-search" id="topbar-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input id="dashboard-search" type="search" placeholder="ابحث عن مهارة أو عضو...">
+                    <div class="search-suggestions" id="search-suggestions" aria-live="polite"></div>
+                </div>
+
+                <div class="topbar-actions">
+                    <a class="topbar-link" href="index.html">الصفحة الرئيسية</a>
+                    <button class="icon-button" type="button" aria-label="الإشعارات">
+                        <i class="fa-regular fa-bell"></i>
+                    </button>
+                    <div class="avatar">D</div>
+                </div>
+            </header>
+
+            <main class="dashboard-content">
+                <section class="hero-panel" id="overview">
+                    <div>
+                        <p class="eyebrow">Dashboard</p>
+                        <h1>صباح الخير، داليا. هذه خلاصة التبادل اليومي لديك.</h1>
+                        <p>كل شيء مرتب في مكان واحد: المهارات المقترحة، الطلبات الجديدة، والجلسات القادمة.</p>
+                    </div>
+                    <div class="hero-actions">
+                        <a class="primary-btn" href="index.html#marketplace">ابحث عن مهارة</a>
+                        <button class="secondary-btn" type="button">إضافة عرض جديد</button>
+                    </div>
+                </section>
+
+                <section class="stats-grid">
+                    <article class="stat-card">
+                        <span><i class="fa-solid fa-bolt"></i></span>
+                        <strong>128</strong>
+                        <p>مطابقة نشطة</p>
+                    </article>
+                    <article class="stat-card">
+                        <span><i class="fa-solid fa-comments"></i></span>
+                        <strong>42</strong>
+                        <p>رسالة هذا الأسبوع</p>
+                    </article>
+                    <article class="stat-card">
+                        <span><i class="fa-solid fa-star"></i></span>
+                        <strong>4.9</strong>
+                        <p>تقييم الملف الشخصي</p>
+                    </article>
+                    <article class="stat-card">
+                        <span><i class="fa-solid fa-diagram-project"></i></span>
+                        <strong>18</strong>
+                        <p>مهارة معروضة</p>
+                    </article>
+                </section>
+
+                <section class="content-grid">
+                    <div class="main-column">
+                        <div class="panel" id="matches">
+                            <div class="panel-head">
+                                <h2>أفضل المطابقات</h2>
+                                <a href="index.html#marketplace">عرض الكل</a>
+                            </div>
+
+                            <div class="match-list">
+                                <article class="match-card">
+                                    <div class="match-avatar">A</div>
+                                    <div class="match-body">
+                                        <h3>Ahmed - Python Mentor</h3>
+                                        <p>يبحث عن شريك يتبادل معه UI/UX وBranding.</p>
+                                        <div class="match-tags">
+                                            <span>Python</span>
+                                            <span>Design</span>
+                                            <span>Online</span>
+                                        </div>
+                                    </div>
+                                    <button class="ghost-mini">تواصل</button>
+                                </article>
+
+                                <article class="match-card">
+                                    <div class="match-avatar alt">S</div>
+                                    <div class="match-body">
+                                        <h3>Sara - English Coach</h3>
+                                        <p>تقبل تبادل المحادثة مع مهارات التسويق وإلقاء العروض.</p>
+                                        <div class="match-tags">
+                                            <span>English</span>
+                                            <span>Marketing</span>
+                                            <span>Flexible</span>
+                                        </div>
+                                    </div>
+                                    <button class="ghost-mini">تواصل</button>
+                                </article>
+                            </div>
+                        </div>
+
+                        <div class="panel" id="activity">
+                            <div class="panel-head">
+                                <h2>النشاط الأخير</h2>
+                                <a href="#">تحديثات</a>
+                            </div>
+
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <span class="dot"></span>
+                                    <div>
+                                        <strong>تمت مطابقة طلب جديد</strong>
+                                        <p>مستخدم جديد يريد تعلم Web Development مقابل تعليم Arabic Conversation.</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="dot"></span>
+                                    <div>
+                                        <strong>جلسة اليوم الساعة 6:30 م</strong>
+                                        <p>جلسة تصميم واجهات مع سارة عبر مكالمة مباشرة.</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="dot"></span>
+                                    <div>
+                                        <strong>تمت إضافة مهارة جديدة</strong>
+                                        <p>أضفت "Content Strategy" إلى ملفك الشخصي لتحسين المطابقات.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="side-column">
+                        <div class="panel" id="sessions">
+                            <div class="panel-head">
+                                <h2>الجلسات القادمة</h2>
+                            </div>
+
+                            <div class="session-card">
+                                <p>اليوم</p>
+                                <strong>06:30 PM</strong>
+                                <span>UI Review Session</span>
+                            </div>
+                            <div class="session-card">
+                                <p>غدًا</p>
+                                <strong>10:00 AM</strong>
+                                <span>English Practice</span>
+                            </div>
+                        </div>
+
+                        <div class="panel" id="skills">
+                            <div class="panel-head">
+                                <h2>المهارات الرائجة</h2>
+                            </div>
+                            <div class="skill-tags">
+                                <span>Python</span>
+                                <span>UI/UX</span>
+                                <span>English</span>
+                                <span>Marketing</span>
+                                <span>Video Editing</span>
+                                <span>Public Speaking</span>
+                            </div>
+                        </div>
+
+                        <div class="panel compact">
+                            <div class="panel-head">
+                                <h2>Quick Note</h2>
+                            </div>
+                            <p>ملفك الشخصي مكتمل بنسبة 82%. أضف صورة وشهادات لرفع الثقة.</p>
+                            <a class="primary-btn full" href="index.html#features">تحسين الملف</a>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="homepage.js"></script>
+</body>
+</html>
